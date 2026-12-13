@@ -9,7 +9,6 @@
     <img src="https://img.shields.io/badge/Gmail-Contact_me-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=1a1a1a" alt="Email"/>
   </a>
 </p>
----
 
 ### 🙋 About Me
 
