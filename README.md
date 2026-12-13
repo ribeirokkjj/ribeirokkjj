@@ -1,15 +1,15 @@
 <h1 align="center">Hi, I'm Ribeiro 👋</h1>
 
 <p align="center">
-  FTC Programmer · WorldSkills Competitor · Joinville, Brazil
+  Building robots that think for themselves 🤖
 </p>
 
 <p align="center">
   <a href="https://instagram.com/ribeiro.kkjj">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  <a href="mailto:SEU_EMAIL@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  <a href="mailto:antonio_ribeiro-n@estudante.sesisenai.org.br">
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
@@ -20,7 +20,6 @@
 - 🎓 Student at **SESI Moinho**, Joinville - SC
 - 🤖 **FIRST Tech Challenge** programmer for teams **#28782 Sunrise** and **#16063 Beta**
 - 🌏 **WorldSkills** competitor in Skill **#23 Autonomous Mobile Robotics**
-- 📫 Reach me at **SEU_EMAIL@gmail.com**
 
 ---
 
